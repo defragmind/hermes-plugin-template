@@ -1,0 +1,8 @@
+name: example-plugin
+version: 1.0.0
+description: Dispatcher-compliant template for building Hermes plugins
+provides_tools:
+  - echo
+  - ping
+provides_hooks:
+  - post_tool_call
